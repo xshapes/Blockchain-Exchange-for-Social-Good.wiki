@@ -1,6 +1,6 @@
-Welcome to the Blockchain-Exchange-for-Social-Good wiki!
+# B.E. Social Good
 
-The following details are meant to kick off discussion and prompt interested, humanitarians to join us in these foundational discussions.
+Our overarching goals: Empower global citizens by providing online spaces where we can collaborate in decentralized networks sharing evidence-based social and environmental solutions. The following Design Statement will help you get up to speed and hopefully prompt interested, humanitarians to join us in our work.
 
 ________________________________________
 
