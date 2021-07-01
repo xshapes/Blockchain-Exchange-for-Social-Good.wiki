@@ -20,12 +20,6 @@ We believe that most government agencies aren’t meeting the needs and goals of
 
 We believe that we can improve the way global solutions can be shared, based on the following criteria: volume of participants, volume of successful solutions implementation, volume of portal traffic, volume of solutions contributed, growth of global partnerships, subscription growth, and volume of lives impacted in positive ways. Lastly, our innovation initiatives can be measured according to their social impact and financial impact, as well as measuring the value derived by the startup teams themselves.
 
-
-
-# Why is it important?
-The world is a complicated tangle of challenges, some of which are truly life threatening, such as pandemics, climate change and global ecocide - not to mention local pollution, gun control, police violence, homelessness, violence towards women, food insecurity and poverty. Yet, since the advent of the Digital Revolution, we have had the means to address some of these issues by collectively sharing solutions across borders. It’s important to now investigate and propagate models for securely sharing successful, evidence-based global solutions that will improve the lives of citizens the world over, including environmental safeguards and innovative green energy solutions. 
-
-
 # What needs are we meeting?
 This is a product that, if designed correctly, i.e. based on and informed by Human Factors principles, can ideally meet the needs of millions of people who will otherwise suffer oppressive outcomes, including death, that could be avoided. This may seem like hyperbole, but a deeper investigation into the varied, global pandemic responses will quickly illustrate that life-saving measures around the world, have been overlooked, with catastrophic results that can be directly tied back to the “aristocratic arrogance” dominating far too many nations in their pandemic responses. And while this proposal is not a silver bullet that will save all people from harm, it is a product and service that is sorely needed when considering the sharing of critical knowledge that can alter the lives of millions of participating global citizens.
 
