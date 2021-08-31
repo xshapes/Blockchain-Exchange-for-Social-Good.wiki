@@ -11,7 +11,7 @@ Locally, nationally and globally, we have successful social service programs and
 
 
 The problem can therefore be defined as: 
-How can we share successful, evidence-based global solutions in a way that is not constrained by dysfunctional government process, protocol and conflicts of interest? 
+How can we share successful, evidence-based global solutions on an online portal that is not constrained by dysfunctional government process, outdated protocol, and/or other potential conflicts of interest? 
 
 ## Hypothesis:
 Blockchain Exchange for Social Good is designed to facilitate the sharing of global resources in a decentralized environment, thereby protecting participant identity, resources and intellectual property. Essentially, we aim to make it easier for any global citizen to participate, collaborate and become compensated for their contributions.
